@@ -1,0 +1,5 @@
+Player URL:
+https://justflymetothemoon.github.io/player/?list=https://raw.githubusercontent.com/justflymetothemoon/dc9b4a34d9e0650a/refs/heads/master/github_master.m3u8
+
+Direct Playlist URL:
+https://raw.githubusercontent.com/justflymetothemoon/dc9b4a34d9e0650a/refs/heads/master/github_master.m3u8
